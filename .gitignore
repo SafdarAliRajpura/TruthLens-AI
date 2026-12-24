@@ -6,3 +6,5 @@ __pycache__/
 *.pth
 .env
 data/
+# Feedback saved by the running API (holds visitors' names and emails)
+user_feedback.csv
